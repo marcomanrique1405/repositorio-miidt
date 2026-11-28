@@ -210,13 +210,17 @@ El proyecto se desarrolló en un equipo de 2 personas con metodología **Scrum**
 | Integrante | Responsabilidad |
 |-----------|-----------------|
 | **Marco Antonio Manrique Castro** ([@marcomanrique1405](https://github.com/marcomanrique1405)) | Panel de administración (`admin/`): CRUD de tesis, búsqueda, filtros por LIES, estado, año y director, contadores en tiempo real, inicio de sesión con contraseñas cifradas, protección CSRF y control de intentos fallidos. |
-| Compañera de equipo | Sitio público de consulta de tesis. |
+| **Arleth Danae Aquino Pochotl** | Sitio público de consulta de tesis. |
+
+El trabajo se organizó en **12 sprints de dos semanas**, y el sistema se validó con pruebas funcionales, de compatibilidad entre navegadores y de penetración (resistencia del inicio de sesión ante inyección SQL).
 
 **Flujo de trabajo en Git:** cada tarea se desarrolló en su propia rama (`task/...`, `feature`) y se integró mediante *pull requests* a `Dev`, para después pasar por `QA` y `release` antes de llegar a `main`.
 
 ## Publicación
 
-El desarrollo de este repositorio fue **aceptado para publicación como artículo en una revista académica (2026)**.
+El desarrollo de este repositorio fue **aceptado para publicación** en *Mikarimin. Revista Científica Multidisciplinaria* (Vol. 13, No. 1, enero 2027):
+
+> Aquino Pochotl, A. D., Manrique Castro, M. A., Castro Sánchez, Z., y Cuevas Valencia, R. E. (2027). *Biblioteca digital para la gestión y consulta de tesis del Posgrado en Ingeniería: Construcción del repositorio MIIDT*. Mikarimin. Revista Científica Multidisciplinaria, 13(1).
 
 ## Licencia
 
