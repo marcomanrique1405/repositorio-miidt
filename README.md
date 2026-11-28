@@ -203,6 +203,21 @@ Página de consulta de tesis de la línea TICs, con las mismas funcionalidades d
 <img width="1919" height="875" alt="image" src="https://github.com/user-attachments/assets/d0e6da30-0c4f-4d8d-8e2f-f8816a5d0046" />
 
 
+## Equipo y Forma de Trabajo
+
+El proyecto se desarrolló en un equipo de 2 personas con metodología **Scrum**:
+
+| Integrante | Responsabilidad |
+|-----------|-----------------|
+| **Marco Antonio Manrique Castro** ([@marcomanrique1405](https://github.com/marcomanrique1405)) | Panel de administración (`admin/`): CRUD de tesis, búsqueda, filtros por LIES, estado, año y director, contadores en tiempo real, inicio de sesión con contraseñas cifradas, protección CSRF y control de intentos fallidos. |
+| Compañera de equipo | Sitio público de consulta de tesis. |
+
+**Flujo de trabajo en Git:** cada tarea se desarrolló en su propia rama (`task/...`, `feature`) y se integró mediante *pull requests* a `Dev`, para después pasar por `QA` y `release` antes de llegar a `main`.
+
+## Publicación
+
+El desarrollo de este repositorio fue **aceptado para publicación como artículo en una revista académica (2026)**.
+
 ## Licencia
 
 Este proyecto es desarrollado y mantenido por la **Maestría en Ingeniería para la Innovación y Desarrollo Tecnológico (MIIDT)** de la **Universidad Autónoma de Guerrero (UAGro)**.
